@@ -1,4 +1,5 @@
 import React from "react";
+import ButtonTap from "./components/ButtonTap";
 import KeyFrame from "./components/KeyFrame";
 import Simple from "./components/Simple";
 
@@ -11,6 +12,7 @@ const App = () => {
       <div className="flex flex-col justify-center items-center gap-10">
         <Simple />
         <KeyFrame />
+        <ButtonTap />
       </div>
     </div>
   );
