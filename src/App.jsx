@@ -1,5 +1,6 @@
 import React from "react";
-import Varaince from "./components/Varaince";
+import Counter from "./components/Advance/Counter";
+// import Varaince from "./components/Varaince";
 // import ButtonTap from "./components/ButtonTap";
 // import KeyFrame from "./components/KeyFrame";
 // import Simple from "./components/Simple";
@@ -21,7 +22,8 @@ const App = () => {
       <div>
         <TransitionTyoe />
       </div> */}
-      <Varaince />
+      {/* <Varaince /> */}
+      <Counter />
     </div>
   );
 };
