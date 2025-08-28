@@ -1,5 +1,6 @@
 import React from "react";
-import Counter from "./components/Advance/Counter";
+import ScrollReveal from "./components/Advance/ScrollReveal";
+// import Counter from "./components/Advance/Counter";
 // import Varaince from "./components/Varaince";
 // import ButtonTap from "./components/ButtonTap";
 // import KeyFrame from "./components/KeyFrame";
@@ -9,7 +10,7 @@ import Counter from "./components/Advance/Counter";
 
 const App = () => {
   return (
-    <div className="bg-amber-100 h-dvh mb-1">
+    <div className="bg-amber-100 h-full p-3 mb-1">
       {/* <h1 className=" text-5xl text-cyan-300 bg-rose-400 text-center mb-10 font-semibold">
         Framer Motion
       </h1>
@@ -23,7 +24,8 @@ const App = () => {
         <TransitionTyoe />
       </div> */}
       {/* <Varaince /> */}
-      <Counter />
+      {/* <Counter /> */}
+      <ScrollReveal />
     </div>
   );
 };
